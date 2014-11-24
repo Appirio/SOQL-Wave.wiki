@@ -54,17 +54,17 @@ When the metadata gets generated it sets default format based on the actual Sale
 - Date --> yyyy-MM-dd
 - DATETIME --> yyyy-MM-dd’T’HH:mm:ssZ
 - CURRENCY --> $#,###.00
-
+![Auto](https://github.com/Appirio/SOQL-Wave/blob/master/SoqlWave/img/typeForamt.gif)
 
 ### Change facts to dimension:
  
 By default metadata detection classifies INTEGER/DOUBLE/CURRENCY dataTypes to Numeric. If the use case requires a specific field to be classified as dimension, you can change data type from Numeric to Text. The same applies for the datatype "Date".
-
+![Auto](https://github.com/Appirio/SOQL-Wave/blob/master/SoqlWave/img/changeDim.gif)
 
 ### Multi New/Edit:
  
 The tool provides user-friendly option to create/update multiple metadata at the same time
-
+![Auto](https://github.com/Appirio/SOQL-Wave/blob/master/SoqlWave/img/mutiEdit.gif)
 
 # Upload Data to Wave
 ***
@@ -73,10 +73,11 @@ These are the features available in this category.
 
 ### Upload data to Wave. 
 When you are satisfied with the SOQL analysis, click the “Create Dataset” button. It initiates a background process to split the result set to small batches and upload them to InsightExtenalDataPart.
-
+![Auto](https://github.com/Appirio/SOQL-Wave/blob/master/SoqlWave/img/uploadToWave.png)
 
 ### Data upload status.
 This tool also displays the upload status when a huge dataset is uploaded to Wave.
+![Auto](https://github.com/Appirio/SOQL-Wave/blob/master/SoqlWave/img/uploadStatus.gif)
 
 # Installation
 ***
@@ -87,7 +88,7 @@ Login to SFDC wave org. Copy the unmanaged url for this tool in the browser and 
 ***
 
 Open the Datasets tab from All Tabs menu.
-
+![Auto](https://github.com/Appirio/SOQL-Wave/blob/master/SoqlWave/img/access.gif)
 
 # Common Installation error
 ***
@@ -100,7 +101,8 @@ The tool create Dataset tab by default. If your org has more tabs than the allow
 
 ### Orphan Trigger:
 
-Few SFDC org template have orphaned trigger which might throw the below error.  
+Few SFDC org template have orphaned trigger which might throw the below error.
+![Auto](https://github.com/Appirio/SOQL-Wave/blob/master/SoqlWave/img/error1.gif)
 Delete the following triggers & try the install process.
 - adduserskillgroup
 - deleteuserstoskillgroup
@@ -117,5 +119,5 @@ Follow these steps to uninstall this unmanaged package.
 - Navigate to setup menu.
 - Search for “Installed Packages”.
 - Click “uninstall” link against DatasetManager.
-
+![Auto](https://github.com/Appirio/SOQL-Wave/blob/master/SoqlWave/img/unistall.gif)
 
