@@ -40,49 +40,49 @@ Metadata field are auto classified to wave field types based on the actual Sales
 - All others --> Text
 
 
-Update field type format:
+### Update field type format:
  
 When the metadata gets generated it sets default format based on the actual Salesforce field definition.
-INTEGER --> #
-DOUBLE --> #.00
-Date --> yyyy-MM-dd
-DATETIME --> yyyy-MM-dd’T’HH:mm:ssZ
-CURRENCY --> $#,###.00
+- INTEGER --> #
+- DOUBLE --> #.00
+- Date --> yyyy-MM-dd
+- DATETIME --> yyyy-MM-dd’T’HH:mm:ssZ
+- CURRENCY --> $#,###.00
 
 
-Change facts to dimension:
+### Change facts to dimension:
  
 By default metadata detection classifies INTEGER/DOUBLE/CURRENCY dataTypes to Numeric. If the use case requires a specific field to be classified as dimension, you can change data type from Numeric to Text. The same applies for the datatype "Date".
 
 
-Multi New/Edit:
+### Multi New/Edit:
  
 The tool provides user-friendly option to create/update multiple metadata at the same time
 
 
-
-
-Upload Data to Wave
+# Upload Data to Wave
  These are the features available in this category.
-Upload data to Wave. 
-When you are satisfied with the SOQL analysis, click the “Create Dataset” button. It initiate a background process to split the result set to small batches and upload them to InsightExtenalDataPart.
+
+### Upload data to Wave. 
+When you are satisfied with the SOQL analysis, click the “Create Dataset” button. It initiates a background process to split the result set to small batches and upload them to InsightExtenalDataPart.
 
 
-Data upload status.
+### Data upload status.
 This tool also displays the upload status when a huge dataset is uploaded to Wave.
 
-Installation
+# Installation
  Login to SFDC wave org. Copy the unmanaged url for this tool in the browser and hit enter. Follow the installation instruction.
-Accessing the tool
+
+# Accessing the tool
  Open the Datasets tab from All Tabs menu.
 
 
-Common Installation error:
-These are the common problems while installing this unmanaged package.
-1.     Tab limit:
+# Common Installation error
+These are the common problems while installing this un-managed package.
+1. Tab limit:
 The tool create Dataset tab by default. If your org has more tabs than the allowed limit. Delete few custom tabs to install this tool.
  
-2.      Orphan Trigger:
+2. Orphan Trigger:
 Few SFDC org template have orphaned trigger which might throw the below error.  
  
 Delete the following triggers & try the install process.
@@ -93,10 +93,11 @@ onpsucreationbeforeinsert
 completefirstresponsecasecomment
 defaultentitlement
 attachscreenspopcontacttransacrtipt.
-Uninstall
+
+# Uninstall
 Follow these steps to uninstall this unmanaged package.
-Navigate to setup menu.
-Search for “Installed Packages”.
-Click “uninstall” link against DatasetManager.
+- Navigate to setup menu.
+- Search for “Installed Packages”.
+- Click “uninstall” link against DatasetManager.
 
 
