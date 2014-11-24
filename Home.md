@@ -27,16 +27,17 @@ These are the list of niche features provided by  SOQL wave compared to workbenc
 * It supports the DESC command.
 * It supports LIST OBJECTS to see a list of all sobjects.
 * You can get output in CSV format. 
-* Create JSON Metadata
-* Wave uses the JSON metadata uploaded to InsightExternalData to format/classify the raw data. SOQL Wave tool provides a gUI based configuration to create these complex JSON.
+
+# Create JSON Metadata
+Wave uses the JSON metadata uploaded to InsightExternalData to format/classify the raw data. SOQL Wave tool provides a gUI based configuration to create these complex JSON.
  
 These are the highlights:
 
-Auto classify:
+### Auto classify:
 Metadata field are auto classified to wave field types based on the actual Salesforce field definition.
-INTEGER/DOUBLE/CURRENCY --> Numeric.
-DATE/DATETIME --> Date.
- All others --> Text
+- INTEGER/DOUBLE/CURRENCY --> Numeric.
+- DATE/DATETIME --> Date.
+- All others --> Text
 
 
 Update field type format:
