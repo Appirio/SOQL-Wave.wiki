@@ -11,7 +11,7 @@ These are the high level features provided by SOQL Wave
 * Data upload to Wave
 
 ### Demo video
-Basic : http://screencast.com/t/lfiTYI6Rpm
+Basic: http://screencast.com/t/lfiTYI6Rpm
 New features: http://screencast.com/t/UfuLvFLf
 
 # Enhanced SOQL tool
