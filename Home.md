@@ -88,13 +88,13 @@ The tool create Dataset tab by default. If your org has more tabs than the allow
 
 Few SFDC org template have orphaned trigger which might throw the below error.  
 Delete the following triggers & try the install process.
-1. adduserskillgroup
-1. deleteuserstoskillgroup
-1. completefirstresponsemail
-1. onpsucreationbeforeinsert
-1. completefirstresponsecasecomment
-1. defaultentitlement
-1. attachscreenspopcontacttransacrtipt.
+- adduserskillgroup
+- deleteuserstoskillgroup
+- completefirstresponsemail
+- onpsucreationbeforeinsert
+- completefirstresponsecasecomment
+- defaultentitlement
+- attachscreenspopcontacttransacrtipt.
 
 # Uninstall
 Follow these steps to uninstall this unmanaged package.
