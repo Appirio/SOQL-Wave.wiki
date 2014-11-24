@@ -67,11 +67,11 @@ The tool provides user-friendly option to create/update multiple metadata at the
 
 
 # Upload Data to Wave
- These are the features available in this category.
-
-### Upload data to Wave. 
 ***
 
+These are the features available in this category.
+
+### Upload data to Wave. 
 When you are satisfied with the SOQL analysis, click the “Create Dataset” button. It initiates a background process to split the result set to small batches and upload them to InsightExtenalDataPart.
 
 
@@ -81,12 +81,12 @@ This tool also displays the upload status when a huge dataset is uploaded to Wav
 # Installation
 ***
 
- Login to SFDC wave org. Copy the unmanaged url for this tool in the browser and hit enter. Follow the installation instruction.
+Login to SFDC wave org. Copy the unmanaged url for this tool in the browser and hit enter. Follow the installation instruction.
 
 # Accessing the tool
 ***
 
- Open the Datasets tab from All Tabs menu.
+Open the Datasets tab from All Tabs menu.
 
 
 # Common Installation error
