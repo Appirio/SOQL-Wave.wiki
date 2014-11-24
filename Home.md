@@ -80,14 +80,13 @@ This tool also displays the upload status when a huge dataset is uploaded to Wav
 # Common Installation error
 These are the common problems while installing this un-managed package.
 
-1. Tab limit:
+### Tab limit:
 
 The tool create Dataset tab by default. If your org has more tabs than the allowed limit. Delete few custom tabs to install this tool.
 
-2. Orphan Trigger:
+### Orphan Trigger:
 
 Few SFDC org template have orphaned trigger which might throw the below error.  
- 
 Delete the following triggers & try the install process.
 1. adduserskillgroup
 1. deleteuserstoskillgroup
