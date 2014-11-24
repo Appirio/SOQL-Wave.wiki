@@ -6,9 +6,9 @@ Appirio’s SOQL utility is a browser based query analyzer that provides a set o
 Appirio’s SOQL Wave tool is built on top of above tool that enables user to upload Salesforce data to Analytics Cloud with few button clicks. This tool is very handy when you want to demo SFDC Wave while the data is in the same org as Wave. This tool supports up to 50 million records.
  
 These are the high level features provided by SOQL Wave
-1. Enhanced SOQL tool.
-2. Create JSON Metadata.
-3. Data upload to Wave
+* Enhanced SOQL tool.
+* Create JSON Metadata.
+* Data upload to Wave
 
 ### Demo video
 Basic : http://screencast.com/t/lfiTYI6Rpm
