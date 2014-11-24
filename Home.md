@@ -71,11 +71,11 @@ The tool provides user-friendly option to create/update multiple metadata at the
 
 These are the features available in this category.
 
-### Upload data to Wave. 
+### Upload data to Wave: 
 When you are satisfied with the SOQL analysis, click the “Create Dataset” button. It initiates a background process to split the result set to small batches and upload them to InsightExtenalDataPart.
 ![Auto](https://github.com/Appirio/SOQL-Wave/blob/master/SoqlWave/img/uploadToWave.png)
 
-### Data upload status.
+### Data upload status:
 This tool also displays the upload status when a huge dataset is uploaded to Wave.
 ![Auto](https://github.com/Appirio/SOQL-Wave/blob/master/SoqlWave/img/uploadStatus.gif)
 
