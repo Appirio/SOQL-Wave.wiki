@@ -11,8 +11,9 @@ These are the high level features provided by SOQL Wave
 * Data upload to Wave
 
 ### Demo video
-> Basic: http://screencast.com/t/lfiTYI6Rpm
-> New features: http://screencast.com/t/UfuLvFLf
+Basic: http://screencast.com/t/lfiTYI6Rpm
+
+New features: http://screencast.com/t/UfuLvFLf
 
 # Enhanced SOQL tool
 These are the list of niche features provided by  SOQL wave compared to workbench.
