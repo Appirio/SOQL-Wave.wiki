@@ -18,6 +18,8 @@ Basic: http://screencast.com/t/lfiTYI6Rpm
 New features: http://screencast.com/t/UfuLvFLf
 
 # Enhanced SOQL tool
+***
+
 These are the list of niche features provided by  SOQL wave compared to workbench.
  
 * It lives right inside your org - so it's really quick & easy to get to.
@@ -31,6 +33,8 @@ These are the list of niche features provided by  SOQL wave compared to workbenc
 * You can get output in CSV format. 
 
 # Create JSON Metadata
+***
+
 Wave uses the JSON metadata uploaded to InsightExternalData to format/classify the raw data. SOQL Wave tool provides a gUI based configuration to create these complex JSON.
  
 These are the highlights:
@@ -66,6 +70,8 @@ The tool provides user-friendly option to create/update multiple metadata at the
  These are the features available in this category.
 
 ### Upload data to Wave. 
+***
+
 When you are satisfied with the SOQL analysis, click the “Create Dataset” button. It initiates a background process to split the result set to small batches and upload them to InsightExtenalDataPart.
 
 
@@ -73,13 +79,19 @@ When you are satisfied with the SOQL analysis, click the “Create Dataset” bu
 This tool also displays the upload status when a huge dataset is uploaded to Wave.
 
 # Installation
+***
+
  Login to SFDC wave org. Copy the unmanaged url for this tool in the browser and hit enter. Follow the installation instruction.
 
 # Accessing the tool
+***
+
  Open the Datasets tab from All Tabs menu.
 
 
 # Common Installation error
+***
+
 These are the common problems while installing this un-managed package.
 
 ### Tab limit:
@@ -99,6 +111,8 @@ Delete the following triggers & try the install process.
 - attachscreenspopcontacttransacrtipt.
 
 # Uninstall
+***
+
 Follow these steps to uninstall this unmanaged package.
 - Navigate to setup menu.
 - Search for “Installed Packages”.
