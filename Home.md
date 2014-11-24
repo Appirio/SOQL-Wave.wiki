@@ -44,7 +44,7 @@ Metadata field are auto classified to wave field types based on the actual Sales
 - INTEGER/DOUBLE/CURRENCY --> Numeric.
 - DATE/DATETIME --> Date.
 - All others --> Text
-
+![Auto](https://github.com/Appirio/SOQL-Wave/blob/master/SoqlWave/img/autoClassifygif.gif)
 
 ### Update field type format:
  
