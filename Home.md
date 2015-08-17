@@ -121,3 +121,5 @@ Follow these steps to uninstall this unmanaged package.
 - Click “uninstall” link against DatasetManager.
 ![Auto](https://github.com/Appirio/SOQL-Wave/blob/master/SoqlWave/img/unistall.gif)
 
+# Download
+***
